@@ -56,8 +56,8 @@ Input values are rendered as React text (not injected HTML). Photo uploads are r
 
 ## Developer
 SAAD SHEIKH  
-Email: [ahmadsaad8420@gmail.com](mailto:ahmadsaad8420@gmail.com)  
-Phone: [+880162279259](tel:+880162279259)
+Email: [ahmad.saad.8420@gmail.com](mailto:ahmad.saad.8420@gmail.com)  
+Phone: [+8801622792592](tel:+8801622792592)
 
 ## Legal
 Student and employee designs are prototypes unless issued or authorized by the relevant institution. Users are responsible for content, permissions, and QR information they share.
